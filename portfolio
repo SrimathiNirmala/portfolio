@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <div class="nav">
+        <p>Home</p>
+        <p>Projects</p>
+    </div>
+    
+    <h1>Srimathi Nirmala M</h1>
+    <h4>Sathyabama University</h4>
+    <p>i'm a 19 y/o cs undergrad student. i love building things and solving problems. i enjoy language design, theoretical computer science and i live on the terminal. if i'm not coding, i'm probably doing fishing or obsessing over mechanical keyboards.</p>
+    <h3>Works</h3>
+    <h4>Crowd monitor</h4>
+    <p>Crowd Monitor is a system that monitors crowd density in public spaces using real-time surveillance and AI-based analysis.</p>
+    <h4>Home Treasure Hunt</h4>
+    <p>A Treasure Hunt is an interactive game where participants solve clues, riddles, and puzzles to find hidden objects or rewards. It encourages teamwork, logical thinking, problem-solving, and creativity.</p>
+    <h4>Links</h4>
+    <p>email</p>
+       <p>github</p> 
+       <p>linkedin</p>
+       <p>discord</p>
+</body> 
+</html>

@@ -1,0 +1,26 @@
+
+    body{ 
+        background-color:lightblue;
+    }
+    div{
+        background-color: white;
+        width: 400px;
+        height: 300px;
+        border: 2px solid black;
+        padding-top:80px;
+        display: block;
+        margin: 0px auto;
+        justify-content: center;
+    }
+
+    .b{
+        background-color: green;
+        border:3px solid black;
+        color:white;
+        width:100px;
+        text-align:center;
+        display:block;
+        height:25px;
+        margin:20px auto;
+        border-radius:10px;
+    }
